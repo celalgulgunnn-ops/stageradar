@@ -1,0 +1,18 @@
+{
+  "updated_at": "2026-12-27T23:13:26.500485+00:00",
+  "total": 696,
+  "errors": [
+    {
+      "genre": "dj",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    {
+      "genre": "house",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    {
+      "genre": "afro house",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    }
+  ]
+}
