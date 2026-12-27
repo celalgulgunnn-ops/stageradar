@@ -1,0 +1,21 @@
+name: Artist discovery
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 2,14 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: artist-discovery
+  cancel-in-progress: false
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/artist_discovery.py
+      - run: |
+          git config user.name "StageRadar Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add artists-discovered.json artist-discovery-state.json artist-discovery-status.json
+          git diff --cached --quiet || (git commit -m "Expand artist discovery catalog" && git pull --rebase && git push)
