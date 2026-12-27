@@ -202,5 +202,101 @@
     "source": "https://hushpattaya.com/en/calendar/hollywood-pattaya-international-djs-for-christmas-and-countdown-2027",
     "price": "",
     "id": "2027-01-02GOKU & STTY at Hollywood"
+  },
+  {
+    "city": "Bangkok",
+    "date": "2026-12-28",
+    "time": "20:00",
+    "name": "Monday Night Minimal & Techno Vinyl Sessions",
+    "venue": "Culture Cafe",
+    "artist": "plazdj",
+    "genre": "Techno",
+    "source": "https://ra.co/events/th/bangkok",
+    "price": "",
+    "id": "2026-12-28Monday Night Minimal & Techno Vinyl Sessions"
+  },
+  {
+    "city": "Bangkok",
+    "date": "2026-12-29",
+    "time": "",
+    "name": "Hakone Hotspring in Bangkok",
+    "venue": "Elsewhere",
+    "artist": "Gemnital, Jesse Chen, Mike Kenta, L-CC",
+    "genre": "Club",
+    "source": "https://ra.co/events/th/bangkok",
+    "price": "",
+    "id": "2026-12-29Hakone Hotspring in Bangkok"
+  },
+  {
+    "city": "Bangkok",
+    "date": "2026-12-30",
+    "time": "",
+    "name": "Hard Techno Rave",
+    "venue": "Amnesia",
+    "artist": "Sam Laxton",
+    "genre": "Techno",
+    "source": "https://ra.co/events/th/bangkok",
+    "price": "",
+    "id": "2026-12-30Hard Techno Rave"
+  },
+  {
+    "city": "Bangkok",
+    "date": "2026-12-31",
+    "time": "",
+    "name": "DUAL NEW YEAR PARTY",
+    "venue": "Dual",
+    "artist": "CIVIC BOYS, Eizu, LILI, Wilba",
+    "genre": "Club",
+    "source": "https://ra.co/events/th/bangkok",
+    "price": "",
+    "id": "2026-12-31DUAL NEW YEAR PARTY"
+  },
+  {
+    "city": "Antalya",
+    "date": "2026-12-31",
+    "time": "21:00",
+    "name": "Holly Yılbaşı Partisi",
+    "venue": "Holly Stone Performance Hall Antalya",
+    "artist": "Not announced",
+    "genre": "Club",
+    "source": "https://www.bubilet.com.tr/antalya",
+    "price": "950 TRY",
+    "id": "2026-12-31Holly Yılbaşı Partisi"
+  },
+  {
+    "city": "Antalya",
+    "date": "2026-12-31",
+    "time": "20:00",
+    "name": "Puzzle New Year Party",
+    "venue": "Puzzle Social House",
+    "artist": "Not announced",
+    "genre": "Club",
+    "source": "https://www.bubilet.com.tr/antalya",
+    "price": "750 TRY",
+    "id": "2026-12-31Puzzle New Year Party"
+  },
+  {
+    "city": "Antalya",
+    "date": "2026-12-31",
+    "time": "21:00",
+    "name": "PANGO × DARK ANGEL",
+    "venue": "Dark Angel Performance Hall",
+    "artist": "PANGO",
+    "genre": "Club",
+    "source": "https://www.bubilet.com.tr/antalya",
+    "price": "",
+    "id": "2026-12-31PANGO × DARK ANGEL"
+  },
+  {
+    "city": "Antalya",
+    "date": "2027-01-17",
+    "time": "20:00",
+    "name": "Motive Konseri",
+    "venue": "Nazım Hikmet Fuar ve Kongre Merkezi",
+    "artist": "Motive",
+    "genre": "Live",
+    "source": "https://www.bubilet.com.tr/en/antalya",
+    "price": "1300 TRY",
+    "id": "2027-01-17Motive Konseri"
   }
 ]
