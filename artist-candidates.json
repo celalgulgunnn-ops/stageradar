@@ -1,0 +1,884 @@
+[
+  {
+    "name": "Anyma",
+    "genre": "Melodic Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Anyma",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Anyma"
+  },
+  {
+    "name": "Tale Of Us",
+    "genre": "Melodic Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Tale%20Of%20Us",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Tale%20Of%20Us"
+  },
+  {
+    "name": "Adriatique",
+    "genre": "Melodic Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Adriatique",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Adriatique"
+  },
+  {
+    "name": "ARTBAT",
+    "genre": "Melodic Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/ARTBAT",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=ARTBAT"
+  },
+  {
+    "name": "Mind Against",
+    "genre": "Melodic Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Mind%20Against",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Mind%20Against"
+  },
+  {
+    "name": "Kevin de Vries",
+    "genre": "Melodic Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Kevin%20de%20Vries",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Kevin%20de%20Vries"
+  },
+  {
+    "name": "Massano",
+    "genre": "Melodic Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Massano",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Massano"
+  },
+  {
+    "name": "Mathame",
+    "genre": "Melodic Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Mathame",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Mathame"
+  },
+  {
+    "name": "Innellea",
+    "genre": "Melodic Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Innellea",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Innellea"
+  },
+  {
+    "name": "Argy",
+    "genre": "Melodic Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Argy",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Argy"
+  },
+  {
+    "name": "CamelPhat",
+    "genre": "Melodic Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/CamelPhat",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=CamelPhat"
+  },
+  {
+    "name": "Agents Of Time",
+    "genre": "Melodic Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Agents%20Of%20Time",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Agents%20Of%20Time"
+  },
+  {
+    "name": "Stephan Bodzin",
+    "genre": "Melodic Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Stephan%20Bodzin",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Stephan%20Bodzin"
+  },
+  {
+    "name": "Colyn",
+    "genre": "Melodic Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Colyn",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Colyn"
+  },
+  {
+    "name": "Fideles",
+    "genre": "Melodic Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Fideles",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Fideles"
+  },
+  {
+    "name": "David Guetta",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/David%20Guetta",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=David%20Guetta"
+  },
+  {
+    "name": "Calvin Harris",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Calvin%20Harris",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Calvin%20Harris"
+  },
+  {
+    "name": "Martin Garrix",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Martin%20Garrix",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Martin%20Garrix"
+  },
+  {
+    "name": "Tiësto",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Ti%C3%ABsto",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Ti%C3%ABsto"
+  },
+  {
+    "name": "Armin van Buuren",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Armin%20van%20Buuren",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Armin%20van%20Buuren"
+  },
+  {
+    "name": "Hardwell",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Hardwell",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Hardwell"
+  },
+  {
+    "name": "Afrojack",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Afrojack",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Afrojack"
+  },
+  {
+    "name": "Alesso",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Alesso",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Alesso"
+  },
+  {
+    "name": "Avicii",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Avicii",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Avicii"
+  },
+  {
+    "name": "Swedish House Mafia",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Swedish%20House%20Mafia",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Swedish%20House%20Mafia"
+  },
+  {
+    "name": "Steve Angello",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Steve%20Angello",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Steve%20Angello"
+  },
+  {
+    "name": "Axwell",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Axwell",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Axwell"
+  },
+  {
+    "name": "Sebastian Ingrosso",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Sebastian%20Ingrosso",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Sebastian%20Ingrosso"
+  },
+  {
+    "name": "Oliver Heldens",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Oliver%20Heldens",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Oliver%20Heldens"
+  },
+  {
+    "name": "Don Diablo",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Don%20Diablo",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Don%20Diablo"
+  },
+  {
+    "name": "KAAZE",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/KAAZE",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=KAAZE"
+  },
+  {
+    "name": "Laidback Luke",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Laidback%20Luke",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Laidback%20Luke"
+  },
+  {
+    "name": "Kaskade",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Kaskade",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Kaskade"
+  },
+  {
+    "name": "deadmau5",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/deadmau5",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=deadmau5"
+  },
+  {
+    "name": "Eric Prydz",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Eric%20Prydz",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Eric%20Prydz"
+  },
+  {
+    "name": "Disclosure",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Disclosure",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Disclosure"
+  },
+  {
+    "name": "Duke Dumont",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Duke%20Dumont",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Duke%20Dumont"
+  },
+  {
+    "name": "MK",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/MK",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=MK"
+  },
+  {
+    "name": "Gorgon City",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Gorgon%20City",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Gorgon%20City"
+  },
+  {
+    "name": "Dom Dolla",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Dom%20Dolla",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Dom%20Dolla"
+  },
+  {
+    "name": "John Summit",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/John%20Summit",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=John%20Summit"
+  },
+  {
+    "name": "FISHER",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/FISHER",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=FISHER"
+  },
+  {
+    "name": "Chris Lake",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Chris%20Lake",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Chris%20Lake"
+  },
+  {
+    "name": "Green Velvet",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Green%20Velvet",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Green%20Velvet"
+  },
+  {
+    "name": "Claptone",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Claptone",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Claptone"
+  },
+  {
+    "name": "Solomun",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Solomun",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Solomun"
+  },
+  {
+    "name": "Jamie Jones",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Jamie%20Jones",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Jamie%20Jones"
+  },
+  {
+    "name": "The Martinez Brothers",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/The%20Martinez%20Brothers",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=The%20Martinez%20Brothers"
+  },
+  {
+    "name": "Michael Bibi",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Michael%20Bibi",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Michael%20Bibi"
+  },
+  {
+    "name": "PAWSA",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/PAWSA",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=PAWSA"
+  },
+  {
+    "name": "Marco Carola",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Marco%20Carola",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Marco%20Carola"
+  },
+  {
+    "name": "Joseph Capriati",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Joseph%20Capriati",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Joseph%20Capriati"
+  },
+  {
+    "name": "Carl Cox",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Carl%20Cox",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Carl%20Cox"
+  },
+  {
+    "name": "Black Coffee",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Black%20Coffee",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Black%20Coffee"
+  },
+  {
+    "name": "Keinemusik",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Keinemusik",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Keinemusik"
+  },
+  {
+    "name": "&ME",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/%26ME",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=%26ME"
+  },
+  {
+    "name": "Rampa",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Rampa",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Rampa"
+  },
+  {
+    "name": "Adam Port",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Adam%20Port",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Adam%20Port"
+  },
+  {
+    "name": "Mahmut Orhan",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Mahmut%20Orhan",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Mahmut%20Orhan"
+  },
+  {
+    "name": "Bedouin",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Bedouin",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Bedouin"
+  },
+  {
+    "name": "Satori",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Satori",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Satori"
+  },
+  {
+    "name": "HUGEL",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/HUGEL",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=HUGEL"
+  },
+  {
+    "name": "Francis Mercier",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Francis%20Mercier",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Francis%20Mercier"
+  },
+  {
+    "name": "Shimza",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Shimza",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Shimza"
+  },
+  {
+    "name": "Caiiro",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Caiiro",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Caiiro"
+  },
+  {
+    "name": "Da Capo",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Da%20Capo",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Da%20Capo"
+  },
+  {
+    "name": "Desiree",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Desiree",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Desiree"
+  },
+  {
+    "name": "DJ Mari Ferrari",
+    "genre": "House",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/DJ%20Mari%20Ferrari",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=DJ%20Mari%20Ferrari"
+  },
+  {
+    "name": "Charlotte de Witte",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Charlotte%20de%20Witte",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Charlotte%20de%20Witte"
+  },
+  {
+    "name": "Amelie Lens",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Amelie%20Lens",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Amelie%20Lens"
+  },
+  {
+    "name": "Adam Beyer",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Adam%20Beyer",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Adam%20Beyer"
+  },
+  {
+    "name": "Nina Kraviz",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Nina%20Kraviz",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Nina%20Kraviz"
+  },
+  {
+    "name": "ANNA",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/ANNA",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=ANNA"
+  },
+  {
+    "name": "Enrico Sangiuliano",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Enrico%20Sangiuliano",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Enrico%20Sangiuliano"
+  },
+  {
+    "name": "Reinier Zonneveld",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Reinier%20Zonneveld",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Reinier%20Zonneveld"
+  },
+  {
+    "name": "I Hate Models",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/I%20Hate%20Models",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=I%20Hate%20Models"
+  },
+  {
+    "name": "Sara Landry",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Sara%20Landry",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Sara%20Landry"
+  },
+  {
+    "name": "999999999",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/999999999",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=999999999"
+  },
+  {
+    "name": "Dax J",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Dax%20J",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Dax%20J"
+  },
+  {
+    "name": "Ben Klock",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Ben%20Klock",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Ben%20Klock"
+  },
+  {
+    "name": "Marcel Dettmann",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Marcel%20Dettmann",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Marcel%20Dettmann"
+  },
+  {
+    "name": "Richie Hawtin",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Richie%20Hawtin",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Richie%20Hawtin"
+  },
+  {
+    "name": "Jeff Mills",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Jeff%20Mills",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Jeff%20Mills"
+  },
+  {
+    "name": "Robert Hood",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Robert%20Hood",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Robert%20Hood"
+  },
+  {
+    "name": "Chris Liebing",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Chris%20Liebing",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Chris%20Liebing"
+  },
+  {
+    "name": "Len Faki",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Len%20Faki",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Len%20Faki"
+  },
+  {
+    "name": "Sven Väth",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Sven%20V%C3%A4th",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Sven%20V%C3%A4th"
+  },
+  {
+    "name": "Ellen Allien",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Ellen%20Allien",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Ellen%20Allien"
+  },
+  {
+    "name": "Deborah de Luca",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Deborah%20de%20Luca",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Deborah%20de%20Luca"
+  },
+  {
+    "name": "Indira Paganotto",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Indira%20Paganotto",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Indira%20Paganotto"
+  },
+  {
+    "name": "Alignment",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Alignment",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Alignment"
+  },
+  {
+    "name": "Klangkuenstler",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Klangkuenstler",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Klangkuenstler"
+  },
+  {
+    "name": "KI/KI",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/KI%2FKI",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=KI%2FKI"
+  },
+  {
+    "name": "VTSS",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/VTSS",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=VTSS"
+  },
+  {
+    "name": "SPFDJ",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/SPFDJ",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=SPFDJ"
+  },
+  {
+    "name": "Helena Hauff",
+    "genre": "Techno",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Helena%20Hauff",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Helena%20Hauff"
+  },
+  {
+    "name": "Above & Beyond",
+    "genre": "Trance",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Above%20%26%20Beyond",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Above%20%26%20Beyond"
+  },
+  {
+    "name": "Paul van Dyk",
+    "genre": "Trance",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Paul%20van%20Dyk",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Paul%20van%20Dyk"
+  },
+  {
+    "name": "Ferry Corsten",
+    "genre": "Trance",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Ferry%20Corsten",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Ferry%20Corsten"
+  },
+  {
+    "name": "Aly & Fila",
+    "genre": "Trance",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Aly%20%26%20Fila",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Aly%20%26%20Fila"
+  },
+  {
+    "name": "Gareth Emery",
+    "genre": "Trance",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Gareth%20Emery",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Gareth%20Emery"
+  },
+  {
+    "name": "Markus Schulz",
+    "genre": "Trance",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Markus%20Schulz",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Markus%20Schulz"
+  },
+  {
+    "name": "Cosmic Gate",
+    "genre": "Trance",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Cosmic%20Gate",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Cosmic%20Gate"
+  },
+  {
+    "name": "ATB",
+    "genre": "Trance",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/ATB",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=ATB"
+  },
+  {
+    "name": "Andrew Rayel",
+    "genre": "Trance",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Andrew%20Rayel",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Andrew%20Rayel"
+  },
+  {
+    "name": "Giuseppe Ottaviani",
+    "genre": "Trance",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Giuseppe%20Ottaviani",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Giuseppe%20Ottaviani"
+  },
+  {
+    "name": "Skrillex",
+    "genre": "Bass",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Skrillex",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Skrillex"
+  },
+  {
+    "name": "Diplo",
+    "genre": "Bass",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Diplo",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Diplo"
+  },
+  {
+    "name": "Major Lazer",
+    "genre": "Bass",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Major%20Lazer",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Major%20Lazer"
+  },
+  {
+    "name": "Zeds Dead",
+    "genre": "Bass",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Zeds%20Dead",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Zeds%20Dead"
+  },
+  {
+    "name": "Excision",
+    "genre": "Bass",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Excision",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Excision"
+  },
+  {
+    "name": "Subtronics",
+    "genre": "Bass",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Subtronics",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Subtronics"
+  },
+  {
+    "name": "RL Grime",
+    "genre": "Bass",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/RL%20Grime",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=RL%20Grime"
+  },
+  {
+    "name": "NGHTMRE",
+    "genre": "Bass",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/NGHTMRE",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=NGHTMRE"
+  },
+  {
+    "name": "Alison Wonderland",
+    "genre": "Bass",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Alison%20Wonderland",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Alison%20Wonderland"
+  },
+  {
+    "name": "REZZ",
+    "genre": "Bass",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/REZZ",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=REZZ"
+  },
+  {
+    "name": "Chase & Status",
+    "genre": "Bass",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Chase%20%26%20Status",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Chase%20%26%20Status"
+  },
+  {
+    "name": "Sub Focus",
+    "genre": "Bass",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Sub%20Focus",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Sub%20Focus"
+  },
+  {
+    "name": "Dimension",
+    "genre": "Bass",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Dimension",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Dimension"
+  },
+  {
+    "name": "Wilkinson",
+    "genre": "Bass",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Wilkinson",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Wilkinson"
+  },
+  {
+    "name": "Netsky",
+    "genre": "Bass",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Netsky",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Netsky"
+  },
+  {
+    "name": "Andy C",
+    "genre": "Bass",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Andy%20C",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Andy%20C"
+  },
+  {
+    "name": "Pendulum",
+    "genre": "Bass",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Pendulum",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Pendulum"
+  },
+  {
+    "name": "Noisia",
+    "genre": "Bass",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Noisia",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Noisia"
+  },
+  {
+    "name": "Camo & Krooked",
+    "genre": "Bass",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Camo%20%26%20Krooked",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Camo%20%26%20Krooked"
+  },
+  {
+    "name": "Metrik",
+    "genre": "Bass",
+    "verification": "pending",
+    "spotify_search": "https://open.spotify.com/search/Metrik",
+    "soundcloud_search": "https://soundcloud.com/search/people?q=Metrik"
+  }
+]
