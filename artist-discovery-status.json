@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T09:56:55.501383+00:00",
-  "total": 1084,
+  "updated_at": "2026-12-28T23:52:11.947489+00:00",
+  "total": 1806,
   "errors": [
     {
       "genre": "dj",
@@ -11,19 +11,7 @@
       "error": "HTTP Error 503: Service Temporarily Unavailable"
     },
     {
-      "genre": "trance",
-      "error": "HTTP Error 503: Service Temporarily Unavailable"
-    },
-    {
-      "genre": "drum and bass",
-      "error": "HTTP Error 503: Service Temporarily Unavailable"
-    },
-    {
-      "genre": "hardstyle",
-      "error": "HTTP Error 503: Service Temporarily Unavailable"
-    },
-    {
-      "genre": "progressive house",
+      "genre": "house",
       "error": "HTTP Error 503: Service Temporarily Unavailable"
     }
   ]
