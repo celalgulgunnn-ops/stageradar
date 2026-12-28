@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T14:42:21.974304+07:00",
+  "checked_at": "2026-12-29T03:37:24.628679+07:00",
   "sources": [
     {
       "source": "https://republic-nightclub.com/events/",
@@ -23,7 +23,7 @@
     },
     {
       "source": "https://hushpattaya.com/en/calendar",
-      "new": 28,
+      "new": 5,
       "status": "ok"
     },
     {
@@ -33,12 +33,12 @@
     },
     {
       "source": "https://hotel.hardrock.com/pattaya/events-calendar.aspx",
-      "new": 1,
+      "new": 0,
       "status": "ok"
     },
     {
       "source": "https://www.bahtbeat.com/guides/whats-on/",
-      "new": 29,
+      "new": 7,
       "status": "ok"
     },
     {
@@ -53,8 +53,8 @@
     },
     {
       "source": "https://www.clubber.agency/en/events/bangkok/techno/",
-      "status": "error",
-      "message": "The read operation timed out"
+      "new": 0,
+      "status": "ok"
     },
     {
       "source": "https://megatix.in.th/",
