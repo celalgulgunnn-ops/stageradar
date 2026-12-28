@@ -1,0 +1,105 @@
+{
+  "checked_at": "2026-12-28T14:42:21.974304+07:00",
+  "sources": [
+    {
+      "source": "https://republic-nightclub.com/events/",
+      "new": 0,
+      "status": "ok"
+    },
+    {
+      "source": "https://www.esmebeachclub.com/happenings",
+      "new": 0,
+      "status": "ok"
+    },
+    {
+      "source": "https://www.alexabeachclub.com/events/",
+      "new": 0,
+      "status": "ok"
+    },
+    {
+      "source": "https://www.sinabeach.com/",
+      "new": 0,
+      "status": "ok"
+    },
+    {
+      "source": "https://hushpattaya.com/en/calendar",
+      "new": 28,
+      "status": "ok"
+    },
+    {
+      "source": "https://youmevent.com/pattaya/weekend",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "https://hotel.hardrock.com/pattaya/events-calendar.aspx",
+      "new": 1,
+      "status": "ok"
+    },
+    {
+      "source": "https://www.bahtbeat.com/guides/whats-on/",
+      "new": 29,
+      "status": "ok"
+    },
+    {
+      "source": "https://ra.co/events/th/bangkok",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "https://dancefloor.fm/en/events/bangkok",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "https://www.clubber.agency/en/events/bangkok/techno/",
+      "status": "error",
+      "message": "The read operation timed out"
+    },
+    {
+      "source": "https://megatix.in.th/",
+      "new": 0,
+      "status": "ok"
+    },
+    {
+      "source": "https://www.ticketmelon.com/",
+      "new": 0,
+      "status": "ok"
+    },
+    {
+      "source": "https://www.thaiticketmajor.com/",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "https://www.bubilet.com.tr/antalya",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "https://www.biletix.com/search/ANTALYA/en?city=Antalya&searchq=",
+      "new": 0,
+      "status": "ok"
+    },
+    {
+      "source": "https://biletinial.com/",
+      "new": 0,
+      "status": "ok"
+    },
+    {
+      "source": "https://www.antalya.bel.tr/",
+      "new": 0,
+      "status": "ok"
+    },
+    {
+      "source": "https://www.passolig.com.tr/",
+      "new": 0,
+      "status": "ok"
+    },
+    {
+      "source": "https://www.songkick.com/",
+      "new": 0,
+      "status": "ok"
+    }
+  ]
+}
