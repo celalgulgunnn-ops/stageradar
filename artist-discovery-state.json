@@ -2,9 +2,11 @@
   "techno": 100,
   "trance": 100,
   "drum and bass": 100,
-  "dubstep": 100,
+  "dubstep": 200,
   "hardstyle": 100,
-  "electro": 100,
+  "electro": 200,
   "progressive house": 100,
-  "melodic techno": 100
+  "melodic techno": 200,
+  "house": 100,
+  "afro house": 100
 }
