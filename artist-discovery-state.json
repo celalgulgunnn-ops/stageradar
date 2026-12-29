@@ -1,12 +1,12 @@
 {
-  "techno": 100,
-  "trance": 200,
-  "drum and bass": 200,
-  "dubstep": 300,
-  "hardstyle": 200,
-  "electro": 300,
-  "progressive house": 200,
+  "techno": 200,
+  "trance": 300,
+  "drum and bass": 300,
+  "dubstep": 400,
+  "hardstyle": 300,
+  "electro": 400,
+  "progressive house": 300,
   "melodic techno": 300,
-  "house": 100,
-  "afro house": 200
+  "house": 200,
+  "afro house": 300
 }
