@@ -5,8 +5,9 @@
   "dubstep": 400,
   "hardstyle": 300,
   "electro": 400,
-  "progressive house": 300,
+  "progressive house": 400,
   "melodic techno": 300,
   "house": 200,
-  "afro house": 300
+  "afro house": null,
+  "dj": 100
 }
