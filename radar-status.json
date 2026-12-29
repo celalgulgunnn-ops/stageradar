@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T03:37:24.628679+07:00",
+  "checked_at": "2026-12-29T14:53:39.537907+07:00",
   "sources": [
     {
       "source": "https://republic-nightclub.com/events/",
@@ -38,7 +38,7 @@
     },
     {
       "source": "https://www.bahtbeat.com/guides/whats-on/",
-      "new": 7,
+      "new": 0,
       "status": "ok"
     },
     {
@@ -53,8 +53,8 @@
     },
     {
       "source": "https://www.clubber.agency/en/events/bangkok/techno/",
-      "new": 0,
-      "status": "ok"
+      "status": "error",
+      "message": "The read operation timed out"
     },
     {
       "source": "https://megatix.in.th/",

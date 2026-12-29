@@ -1138,5 +1138,65 @@
     "source": "https://www.bahtbeat.com/guides/whats-on/",
     "price": "",
     "id": "2026-12-31Analog"
+  },
+  {
+    "city": "Pattaya",
+    "date": "2026-12-29",
+    "time": "00:00",
+    "name": "New Years Eve Anaya",
+    "venue": "Republic Club Pattaya",
+    "artist": "New Years Eve Anaya",
+    "genre": "Club",
+    "source": "https://hushpattaya.com/en/calendar",
+    "price": "",
+    "id": "2026-12-29New Years Eve Anaya"
+  },
+  {
+    "city": "Pattaya",
+    "date": "2026-12-30",
+    "time": "21:00",
+    "name": "Hollywood Pattaya: International DJs for Christmas & Countdown 2027",
+    "venue": "Hollywood Pattaya",
+    "artist": "Hollywood Pattaya: International DJs for Christmas & Countdown 2027",
+    "genre": "Club",
+    "source": "https://hushpattaya.com/en/calendar",
+    "price": "",
+    "id": "2026-12-30Hollywood Pattaya: International DJs for Christmas & Countdown 2027"
+  },
+  {
+    "city": "Pattaya",
+    "date": "2026-12-30",
+    "time": "21:00",
+    "name": "Party Night at Hollywood Pattaya",
+    "venue": "Hollywood Pattaya",
+    "artist": "Not announced",
+    "genre": "Club",
+    "source": "https://hushpattaya.com/en/calendar",
+    "price": "",
+    "id": "2026-12-30Party Night at Hollywood Pattaya"
+  },
+  {
+    "city": "Pattaya",
+    "date": "2026-12-30",
+    "time": "21:00",
+    "name": "Pattaya Countdown Festival 2027",
+    "venue": "Pattaya Beach Road + Koh Larn",
+    "artist": "Not announced",
+    "genre": "Club",
+    "source": "https://hushpattaya.com/en/calendar",
+    "price": "",
+    "id": "2026-12-30Pattaya Countdown Festival 2027"
+  },
+  {
+    "city": "Pattaya",
+    "date": "2027-01-13",
+    "time": "",
+    "name": "Каста: Тур по Юго-Восточной Азии",
+    "venue": "Lotus Arena Pattaya",
+    "artist": "Not announced",
+    "genre": "Club",
+    "source": "https://hushpattaya.com/en/calendar",
+    "price": "",
+    "id": "2027-01-13Каста: Тур по Юго-Восточной Азии"
   }
 ]
