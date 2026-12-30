@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T14:36:12.884667+07:00",
+  "checked_at": "2026-12-31T00:26:31.218398+07:00",
   "sources": [
     {
       "source": "https://republic-nightclub.com/events/",
@@ -23,7 +23,7 @@
     },
     {
       "source": "https://hushpattaya.com/en/calendar",
-      "new": 3,
+      "new": 0,
       "status": "ok"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "source": "https://www.bahtbeat.com/guides/whats-on/",
-      "new": 2,
+      "new": 10,
       "status": "ok"
     },
     {
@@ -53,8 +53,8 @@
     },
     {
       "source": "https://www.clubber.agency/en/events/bangkok/techno/",
-      "new": 0,
-      "status": "ok"
+      "status": "error",
+      "message": "HTTP Error 502: Bad Gateway"
     },
     {
       "source": "https://megatix.in.th/",
