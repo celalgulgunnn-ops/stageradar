@@ -1534,5 +1534,53 @@
     "source": "https://www.bahtbeat.com/guides/whats-on/",
     "price": "",
     "id": "2026-12-31Countdown 2027: Truefall"
+  },
+  {
+    "city": "Pattaya",
+    "date": "2026-12-31",
+    "time": "21:00",
+    "name": "Party Night at Hollywood Pattaya",
+    "venue": "Hollywood Pattaya",
+    "artist": "Not announced",
+    "genre": "Club",
+    "source": "https://hushpattaya.com/en/calendar",
+    "price": "",
+    "id": "2026-12-31Party Night at Hollywood Pattaya"
+  },
+  {
+    "city": "Pattaya",
+    "date": "2027-01-01",
+    "time": "00:00",
+    "name": "НАШИ 90-Е И 00-Е – БОЛЬШОЙ НОВОГОДНИЙ ФЕСТИВАЛЬ ОТ ВСЕ НАШИ!",
+    "venue": "Lotus Arena Pattaya",
+    "artist": "Not announced",
+    "genre": "Club",
+    "source": "https://hushpattaya.com/en/calendar",
+    "price": "",
+    "id": "2027-01-01НАШИ 90-Е И 00-Е – БОЛЬШОЙ НОВОГОДНИЙ ФЕСТИВАЛЬ ОТ ВСЕ НАШИ!"
+  },
+  {
+    "city": "Pattaya",
+    "date": "2027-02-18",
+    "time": "",
+    "name": "Thailand 52 Super Series Sailing Week 2027",
+    "venue": "Ocean Marina",
+    "artist": "Not announced",
+    "genre": "Club",
+    "source": "https://hushpattaya.com/en/calendar",
+    "price": "",
+    "id": "2027-02-18Thailand 52 Super Series Sailing Week 2027"
+  },
+  {
+    "city": "Pattaya",
+    "date": "2027-04-02",
+    "time": "13:00",
+    "name": "TP52 Sailing World Championship 2027",
+    "venue": "Ocean Marina, Na Jomtien",
+    "artist": "Not announced",
+    "genre": "Club",
+    "source": "https://hushpattaya.com/en/calendar",
+    "price": "",
+    "id": "2027-04-02TP52 Sailing World Championship 2027"
   }
 ]
