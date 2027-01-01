@@ -235,6 +235,17 @@
     "verification": "pending"
   },
   {
+    "id": "010df668-d0b3-4ea6-9aa7-21a84396b5b7",
+    "name": "Exos",
+    "country": "IS",
+    "description": "Icelandic techno producer Arviður Snorrason",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/010df668-d0b3-4ea6-9aa7-21a84396b5b7",
+    "verification": "pending"
+  },
+  {
     "id": "0115bbfa-0f6b-4b48-8bc9-ed79e6bd8f92",
     "name": "Future Forces Inc.",
     "country": "GB",
@@ -1051,6 +1062,17 @@
     "verification": "pending"
   },
   {
+    "id": "07a7a248-35bd-4f19-a176-85b427101d45",
+    "name": "Conforce",
+    "country": "NL",
+    "description": "Boris Bunnik",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/07a7a248-35bd-4f19-a176-85b427101d45",
+    "verification": "pending"
+  },
+  {
     "id": "07aceecf-0fa2-4d51-865f-273313cba931",
     "name": "Timmy Trumpet",
     "country": "AU",
@@ -1502,6 +1524,7 @@
     "country": "GB",
     "description": "",
     "genres": [
+      "techno",
       "trance"
     ],
     "source_url": "https://musicbrainz.org/artist/0b0c25f4-f31c-46a5-a4fb-ccbf53d663bd",
@@ -1631,6 +1654,17 @@
     "verification": "pending"
   },
   {
+    "id": "0b59a279-54ef-4723-854e-a12b61e9581a",
+    "name": "Luke Vibert",
+    "country": "GB",
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/0b59a279-54ef-4723-854e-a12b61e9581a",
+    "verification": "pending"
+  },
+  {
     "id": "0b70e909-b5cc-48fc-96c2-f34ee642878d",
     "name": "Pinch",
     "country": "GB",
@@ -1705,6 +1739,17 @@
       "trance"
     ],
     "source_url": "https://musicbrainz.org/artist/0c205acd-5003-4b0d-b603-fb91b93b6eae",
+    "verification": "pending"
+  },
+  {
+    "id": "0c36be73-c053-4665-89ca-1d6b1c624fee",
+    "name": "Rod Modell",
+    "country": "US",
+    "description": "ambient / techno producer",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/0c36be73-c053-4665-89ca-1d6b1c624fee",
     "verification": "pending"
   },
   {
@@ -1794,6 +1839,17 @@
       "melodic techno"
     ],
     "source_url": "https://musicbrainz.org/artist/0c9cb3b8-55d0-451b-b31d-38f753385ea9",
+    "verification": "pending"
+  },
+  {
+    "id": "0ca22131-3302-4788-98c5-7a5dad2eca8a",
+    "name": "Marc Acardipane",
+    "country": "DE",
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/0ca22131-3302-4788-98c5-7a5dad2eca8a",
     "verification": "pending"
   },
   {
@@ -2330,6 +2386,17 @@
     "verification": "pending"
   },
   {
+    "id": "103a58c9-e6af-4e96-a7d0-781df510cae6",
+    "name": "Zoë Blade",
+    "country": null,
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/103a58c9-e6af-4e96-a7d0-781df510cae6",
+    "verification": "pending"
+  },
+  {
     "id": "10581096-761c-42ba-a86f-274e671c37f5",
     "name": "Betavoice",
     "country": null,
@@ -2630,6 +2697,17 @@
       "electro"
     ],
     "source_url": "https://musicbrainz.org/artist/1258f0d5-1710-4def-bbb2-967b7e944d68",
+    "verification": "pending"
+  },
+  {
+    "id": "126696d8-ce10-474b-a4b9-8fdabe833214",
+    "name": "Vril",
+    "country": "DE",
+    "description": "electronic music producer from Hanover, Germany",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/126696d8-ce10-474b-a4b9-8fdabe833214",
     "verification": "pending"
   },
   {
@@ -4225,7 +4303,8 @@
     "country": "US",
     "description": "American singer",
     "genres": [
-      "electro"
+      "electro",
+      "techno"
     ],
     "source_url": "https://musicbrainz.org/artist/1c46e82f-4764-4d82-a33b-5d5aee5e2881",
     "verification": "pending"
@@ -4449,7 +4528,8 @@
     "country": "GB",
     "description": "Ema Jolly",
     "genres": [
-      "dubstep"
+      "dubstep",
+      "techno"
     ],
     "source_url": "https://musicbrainz.org/artist/1d7693a1-9bab-4bca-9896-1824b784db37",
     "verification": "pending"
@@ -4507,6 +4587,17 @@
       "afro house"
     ],
     "source_url": "https://musicbrainz.org/artist/1de09b21-7852-4a11-91e5-bdcdb48d09dc",
+    "verification": "pending"
+  },
+  {
+    "id": "1de4e373-e597-4087-bf3d-256ec597749e",
+    "name": "Charlotte de Witte",
+    "country": "BE",
+    "description": "formerly Raving George",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/1de4e373-e597-4087-bf3d-256ec597749e",
     "verification": "pending"
   },
   {
@@ -4736,7 +4827,8 @@
     "country": "GB",
     "description": "electronic rock band",
     "genres": [
-      "electro"
+      "electro",
+      "techno"
     ],
     "source_url": "https://musicbrainz.org/artist/1ff10dff-7ac7-4e53-bc02-d5c3cbd8448b",
     "verification": "pending"
@@ -5756,6 +5848,7 @@
     "description": "",
     "genres": [
       "electro",
+      "techno",
       "trance"
     ],
     "source_url": "https://musicbrainz.org/artist/255e2420-5b02-452b-9771-0512ebe78090",
@@ -6478,6 +6571,17 @@
     "verification": "pending"
   },
   {
+    "id": "29b03124-87df-4ee1-8d81-d46381522ec4",
+    "name": "SHXCXCHCXSH",
+    "country": "SE",
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/29b03124-87df-4ee1-8d81-d46381522ec4",
+    "verification": "pending"
+  },
+  {
     "id": "29d56097-175f-456e-9480-92913b435414",
     "name": "POB",
     "country": "GB",
@@ -6935,6 +7039,17 @@
     "verification": "pending"
   },
   {
+    "id": "2c04ff2a-8f15-4811-a17d-14a6b49644b3",
+    "name": "AWeX",
+    "country": "DE",
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/2c04ff2a-8f15-4811-a17d-14a6b49644b3",
+    "verification": "pending"
+  },
+  {
     "id": "2c1583ab-3bfa-41b9-b849-4d4b5d891339",
     "name": "Digital Mystikz",
     "country": "GB",
@@ -7014,6 +7129,17 @@
       "hardstyle"
     ],
     "source_url": "https://musicbrainz.org/artist/2c8eadb9-1f53-4692-abc6-d8dcc3627736",
+    "verification": "pending"
+  },
+  {
+    "id": "2c9323ce-89e6-4fde-acf4-5c552b633e2d",
+    "name": "L/F/D/M",
+    "country": null,
+    "description": "Richard Smith",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/2c9323ce-89e6-4fde-acf4-5c552b633e2d",
     "verification": "pending"
   },
   {
@@ -7267,6 +7393,17 @@
       "dubstep"
     ],
     "source_url": "https://musicbrainz.org/artist/2e242987-67f7-435d-9c79-9c65586c1841",
+    "verification": "pending"
+  },
+  {
+    "id": "2e2cd5a6-63d0-4c43-8625-cf18f975e3c6",
+    "name": "Pacou",
+    "country": "DE",
+    "description": "German techno producer",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/2e2cd5a6-63d0-4c43-8625-cf18f975e3c6",
     "verification": "pending"
   },
   {
@@ -9106,6 +9243,17 @@
     "verification": "pending"
   },
   {
+    "id": "38bf7ee7-dac2-4aeb-a86b-73c3685d711e",
+    "name": "KiNK",
+    "country": "BG",
+    "description": "Strahil Velchev – house/techno artist",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/38bf7ee7-dac2-4aeb-a86b-73c3685d711e",
+    "verification": "pending"
+  },
+  {
     "id": "38e4df82-6079-42f8-91fa-904e0fecf78f",
     "name": "Project Pitchfork",
     "country": "DE",
@@ -9214,6 +9362,17 @@
       "dubstep"
     ],
     "source_url": "https://musicbrainz.org/artist/39b168fa-69e7-4b1a-87fa-baa496b82b72",
+    "verification": "pending"
+  },
+  {
+    "id": "39c704de-b6c7-43d8-85d1-8dabd0a4e9a7",
+    "name": "Anja Schneider",
+    "country": "DE",
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/39c704de-b6c7-43d8-85d1-8dabd0a4e9a7",
     "verification": "pending"
   },
   {
@@ -9604,6 +9763,17 @@
       "afro house"
     ],
     "source_url": "https://musicbrainz.org/artist/3bfdf3f3-98a8-47f3-a49e-b969ea8bd6d8",
+    "verification": "pending"
+  },
+  {
+    "id": "3c02704e-e0ed-4331-801d-f3209d66e8c3",
+    "name": "Bjarki",
+    "country": "IS",
+    "description": "Icelandic DJ/producer Bjarki Runar Sigurdarson",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/3c02704e-e0ed-4331-801d-f3209d66e8c3",
     "verification": "pending"
   },
   {
@@ -11240,6 +11410,28 @@
     "verification": "pending"
   },
   {
+    "id": "45719b11-5e7a-4d8a-83c8-76d9f6b8caf5",
+    "name": "Kid606",
+    "country": "US",
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/45719b11-5e7a-4d8a-83c8-76d9f6b8caf5",
+    "verification": "pending"
+  },
+  {
+    "id": "4578eca4-9ec5-42a4-a4f1-ed9d668e573c",
+    "name": "Art of Fighters",
+    "country": "IT",
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/4578eca4-9ec5-42a4-a4f1-ed9d668e573c",
+    "verification": "pending"
+  },
+  {
     "id": "458e9fc0-28b8-4ba6-a176-00e0e1f9e01c",
     "name": "DJ WERSY",
     "country": "IR",
@@ -11521,7 +11713,8 @@
     "country": null,
     "description": "",
     "genres": [
-      "hardstyle"
+      "hardstyle",
+      "techno"
     ],
     "source_url": "https://musicbrainz.org/artist/4734fce3-9826-47a8-94ed-f14e09038b72",
     "verification": "pending"
@@ -11743,6 +11936,7 @@
       "afro house",
       "dj",
       "house",
+      "techno",
       "trance"
     ],
     "source_url": "https://musicbrainz.org/artist/484a4e90-6899-4e4b-a948-a2255d365340",
@@ -11857,6 +12051,17 @@
       "hardstyle"
     ],
     "source_url": "https://musicbrainz.org/artist/48cb2a05-7dea-4bb1-a500-0130ab80cbe6",
+    "verification": "pending"
+  },
+  {
+    "id": "48ec4bb6-47a6-4e2c-8287-7617464eb193",
+    "name": "Alva Noto",
+    "country": "DE",
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/48ec4bb6-47a6-4e2c-8287-7617464eb193",
     "verification": "pending"
   },
   {
@@ -12284,6 +12489,17 @@
       "trance"
     ],
     "source_url": "https://musicbrainz.org/artist/4c2c6243-0955-4acf-b95f-7929c003e060",
+    "verification": "pending"
+  },
+  {
+    "id": "4c2d2aa9-7b8f-4910-99f9-b8aed8815a55",
+    "name": "Ø [Phase]",
+    "country": null,
+    "description": "Techno producer from London",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/4c2d2aa9-7b8f-4910-99f9-b8aed8815a55",
     "verification": "pending"
   },
   {
@@ -13124,6 +13340,17 @@
     "verification": "pending"
   },
   {
+    "id": "522b0135-00dd-4307-adce-2bf7d51a253f",
+    "name": "Howie B",
+    "country": "GB",
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/522b0135-00dd-4307-adce-2bf7d51a253f",
+    "verification": "pending"
+  },
+  {
     "id": "52491cf4-55df-4d0f-b4d4-c3652f7e122d",
     "name": "ARTY",
     "country": "RU",
@@ -13298,6 +13525,17 @@
       "dubstep"
     ],
     "source_url": "https://musicbrainz.org/artist/5309ca0c-9442-4584-b4aa-b26d3742a4d2",
+    "verification": "pending"
+  },
+  {
+    "id": "5330d6d0-711b-415b-93e4-071e46d0d5f2",
+    "name": "Joey Beltram",
+    "country": "US",
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/5330d6d0-711b-415b-93e4-071e46d0d5f2",
     "verification": "pending"
   },
   {
@@ -14341,6 +14579,17 @@
     "verification": "pending"
   },
   {
+    "id": "5a0d9997-601f-4f5a-9b63-ff0de4e7b477",
+    "name": "Oxia",
+    "country": "FR",
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/5a0d9997-601f-4f5a-9b63-ff0de4e7b477",
+    "verification": "pending"
+  },
+  {
     "id": "5a0df617-7bec-4fa7-8974-bdeb96f8f6cf",
     "name": "DJ Deekline & Ed Solo",
     "country": "GB",
@@ -14547,7 +14796,8 @@
     "country": "GB",
     "description": "",
     "genres": [
-      "melodic techno"
+      "melodic techno",
+      "techno"
     ],
     "source_url": "https://musicbrainz.org/artist/5b32946a-4c08-4a75-b1b1-60700470671f",
     "verification": "pending"
@@ -15493,6 +15743,17 @@
     "verification": "pending"
   },
   {
+    "id": "61bb4f68-d1a3-4a04-aa36-536c36135408",
+    "name": "Eli Brown",
+    "country": null,
+    "description": "Tech House artist",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/61bb4f68-d1a3-4a04-aa36-536c36135408",
+    "verification": "pending"
+  },
+  {
     "id": "61bcc194-dff2-4fce-829e-b5d83e4e2936",
     "name": "Laurentius",
     "country": null,
@@ -15750,6 +16011,17 @@
     "verification": "pending"
   },
   {
+    "id": "632ddd2c-8173-43c3-b668-a0cc024a03ce",
+    "name": "Tom Wax",
+    "country": "DE",
+    "description": "techno DJ Thomas Wedel",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/632ddd2c-8173-43c3-b668-a0cc024a03ce",
+    "verification": "pending"
+  },
+  {
     "id": "633c4ffc-63ff-483b-b83c-374f5e63b298",
     "name": "Chiasm",
     "country": "US",
@@ -15813,6 +16085,17 @@
       "progressive house"
     ],
     "source_url": "https://musicbrainz.org/artist/6373f329-a174-42ff-bd0c-e67146d60b0b",
+    "verification": "pending"
+  },
+  {
+    "id": "638b280a-76b5-4519-b503-fdfa58f8df7a",
+    "name": "Scotty",
+    "country": "DE",
+    "description": "German house/trance artist Oliver Heller",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/638b280a-76b5-4519-b503-fdfa58f8df7a",
     "verification": "pending"
   },
   {
@@ -16024,6 +16307,17 @@
       "trance"
     ],
     "source_url": "https://musicbrainz.org/artist/6546b116-81c8-4783-9219-19f6e8f3c020",
+    "verification": "pending"
+  },
+  {
+    "id": "655d7120-f39d-4dc2-afb8-2365d0c97478",
+    "name": "Simon Carter",
+    "country": null,
+    "description": "techno producer",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/655d7120-f39d-4dc2-afb8-2365d0c97478",
     "verification": "pending"
   },
   {
@@ -16515,6 +16809,17 @@
       "electro"
     ],
     "source_url": "https://musicbrainz.org/artist/68179c0f-792c-407c-8b51-fc2f1b72be91",
+    "verification": "pending"
+  },
+  {
+    "id": "68205877-7c7b-45c7-adb6-2edb9b380e2f",
+    "name": "Kollektiv Turmstrasse",
+    "country": "DE",
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/68205877-7c7b-45c7-adb6-2edb9b380e2f",
     "verification": "pending"
   },
   {
@@ -17113,6 +17418,17 @@
     "verification": "pending"
   },
   {
+    "id": "6b319887-ae0c-416d-9c01-fdf08f95683c",
+    "name": "Bandulu",
+    "country": "GB",
+    "description": "British electronic and reggae group",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/6b319887-ae0c-416d-9c01-fdf08f95683c",
+    "verification": "pending"
+  },
+  {
     "id": "6b367276-e4dc-4a0e-b10e-2eb933d16ff0",
     "name": "Aesthetic Perfection",
     "country": "US",
@@ -17446,6 +17762,17 @@
     "verification": "pending"
   },
   {
+    "id": "6d7238a1-f0bc-4408-93fc-8ec64c06f7af",
+    "name": "Marcel Dettmann",
+    "country": null,
+    "description": "German techno producer",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/6d7238a1-f0bc-4408-93fc-8ec64c06f7af",
+    "verification": "pending"
+  },
+  {
     "id": "6d7b7cd4-254b-4c25-83f6-dd20f98ceacd",
     "name": "M83",
     "country": "FR",
@@ -17692,6 +18019,17 @@
     "verification": "pending"
   },
   {
+    "id": "6f12634a-4774-4a2d-ba49-670c2720397f",
+    "name": "T99",
+    "country": "BE",
+    "description": "Belgian 1990s rave / techno act",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/6f12634a-4774-4a2d-ba49-670c2720397f",
+    "verification": "pending"
+  },
+  {
     "id": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
     "name": "Dua Lipa",
     "country": "GB",
@@ -17779,6 +18117,17 @@
       "hardstyle"
     ],
     "source_url": "https://musicbrainz.org/artist/6fce1a1c-bbca-49be-b93f-b6fd8dca3a14",
+    "verification": "pending"
+  },
+  {
+    "id": "6fd38c3b-00c0-4f92-befc-fa460f1cdcf4",
+    "name": "HI‐LO",
+    "country": "NL",
+    "description": "DJ and producer Oliver Heldens",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/6fd38c3b-00c0-4f92-befc-fa460f1cdcf4",
     "verification": "pending"
   },
   {
@@ -18236,6 +18585,17 @@
       "progressive house"
     ],
     "source_url": "https://musicbrainz.org/artist/727785df-2169-4990-a16c-580828b350d0",
+    "verification": "pending"
+  },
+  {
+    "id": "727ab9ab-741f-4272-91eb-ccbbfa40626c",
+    "name": "Christian Morgenstern",
+    "country": "DE",
+    "description": "German techno artist",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/727ab9ab-741f-4272-91eb-ccbbfa40626c",
     "verification": "pending"
   },
   {
@@ -18932,6 +19292,17 @@
       "trance"
     ],
     "source_url": "https://musicbrainz.org/artist/76bee0a6-10fc-416c-a8fd-d9c91ee9642c",
+    "verification": "pending"
+  },
+  {
+    "id": "76da816f-ea05-4172-ad9e-ffb69c32199f",
+    "name": "Richie Hawtin",
+    "country": "CA",
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/76da816f-ea05-4172-ad9e-ffb69c32199f",
     "verification": "pending"
   },
   {
@@ -20326,6 +20697,17 @@
     "verification": "pending"
   },
   {
+    "id": "7f4ec759-9620-4ea8-942e-365d4925792c",
+    "name": "Claude Young",
+    "country": "US",
+    "description": "techno producer",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/7f4ec759-9620-4ea8-942e-365d4925792c",
+    "verification": "pending"
+  },
+  {
     "id": "7f6bc655-c551-4ec6-999e-36fbed8589b0",
     "name": "Garlington",
     "country": null,
@@ -21021,6 +21403,7 @@
       "house",
       "melodic techno",
       "progressive house",
+      "techno",
       "trance"
     ],
     "source_url": "https://musicbrainz.org/artist/836d43ae-5086-4f45-9e23-b02edca37653",
@@ -21621,6 +22004,17 @@
     "verification": "pending"
   },
   {
+    "id": "86b9a88e-d18f-43c5-9805-f8eb41007aa2",
+    "name": "田中フミヤ",
+    "country": "JP",
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/86b9a88e-d18f-43c5-9805-f8eb41007aa2",
+    "verification": "pending"
+  },
+  {
     "id": "86be6511-987b-4452-8f6e-6c33e2e0d88a",
     "name": "Commander Tom",
     "country": "DE",
@@ -21677,6 +22071,17 @@
     "verification": "pending"
   },
   {
+    "id": "871ba173-eda6-40f2-9e44-4c9d371a965a",
+    "name": "Chloé",
+    "country": "FR",
+    "description": "Chloé Thévenin, French DJ and producer",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/871ba173-eda6-40f2-9e44-4c9d371a965a",
+    "verification": "pending"
+  },
+  {
     "id": "87819dad-cb3d-4bfb-a718-82668533f1df",
     "name": "Tiigers",
     "country": "IT",
@@ -21685,6 +22090,17 @@
       "dubstep"
     ],
     "source_url": "https://musicbrainz.org/artist/87819dad-cb3d-4bfb-a718-82668533f1df",
+    "verification": "pending"
+  },
+  {
+    "id": "8786aa6d-db0b-4957-b9fc-1b50b377a4cd",
+    "name": "Tieum",
+    "country": "FR",
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/8786aa6d-db0b-4957-b9fc-1b50b377a4cd",
     "verification": "pending"
   },
   {
@@ -21985,6 +22401,17 @@
     "verification": "pending"
   },
   {
+    "id": "89ba3bfb-bc98-410b-8784-507bce852dc4",
+    "name": "Damon Wild",
+    "country": "US",
+    "description": "techno producer",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/89ba3bfb-bc98-410b-8784-507bce852dc4",
+    "verification": "pending"
+  },
+  {
     "id": "89ccd7c3-b4f8-45a6-a53f-e903eaaf96be",
     "name": "Jess Glynne",
     "country": "GB",
@@ -22258,7 +22685,8 @@
     "country": "ES",
     "description": "Spanish DJ/producer",
     "genres": [
-      "melodic techno"
+      "melodic techno",
+      "techno"
     ],
     "source_url": "https://musicbrainz.org/artist/8b37b520-60e1-466e-a29f-c17d98a38d3a",
     "verification": "pending"
@@ -22763,6 +23191,17 @@
     "verification": "pending"
   },
   {
+    "id": "8e2af0e5-1c53-4fc0-9067-9ef114bdd3dd",
+    "name": "Soman",
+    "country": "DE",
+    "description": "Kolja Trelle",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/8e2af0e5-1c53-4fc0-9067-9ef114bdd3dd",
+    "verification": "pending"
+  },
+  {
     "id": "8e2e572c-a460-47f5-b909-74794012a6e0",
     "name": "Twistex",
     "country": "NO",
@@ -22917,6 +23356,7 @@
     "genres": [
       "house",
       "progressive house",
+      "techno",
       "trance"
     ],
     "source_url": "https://musicbrainz.org/artist/8eeecca3-3e44-4311-93e5-e67decfafc06",
@@ -23149,7 +23589,8 @@
     "country": "FR",
     "description": "French electronic record producer, composer and DJ",
     "genres": [
-      "electro"
+      "electro",
+      "techno"
     ],
     "source_url": "https://musicbrainz.org/artist/90ba97be-5daf-4365-8704-9a74b780591b",
     "verification": "pending"
@@ -23946,6 +24387,17 @@
     "verification": "pending"
   },
   {
+    "id": "969292d5-1609-4f2c-b48a-b3955ffe636d",
+    "name": "Re-Style",
+    "country": null,
+    "description": "Hardcore",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/969292d5-1609-4f2c-b48a-b3955ffe636d",
+    "verification": "pending"
+  },
+  {
     "id": "96a7fb16-04e0-4017-b660-b7614e849187",
     "name": "Mendum",
     "country": null,
@@ -24416,6 +24868,17 @@
     "verification": "pending"
   },
   {
+    "id": "9964ddf9-f660-46f7-8f26-1f3fb18cf0ff",
+    "name": "Matt Gray",
+    "country": "GB",
+    "description": "UK techno DJ/producer, former video game composer",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/9964ddf9-f660-46f7-8f26-1f3fb18cf0ff",
+    "verification": "pending"
+  },
+  {
     "id": "996a7ed9-d3ae-4a09-819d-c864e7056b47",
     "name": "Wink",
     "country": "US",
@@ -24648,6 +25111,7 @@
     "description": "",
     "genres": [
       "progressive house",
+      "techno",
       "trance"
     ],
     "source_url": "https://musicbrainz.org/artist/9b0996d8-ce15-4e37-834c-b6c43cb8bf14",
@@ -24754,6 +25218,17 @@
     "verification": "pending"
   },
   {
+    "id": "9b8a7329-d57a-47ba-9110-161e4876267d",
+    "name": "DJ Technetium",
+    "country": "JP",
+    "description": "makina/hardcore project from Japan",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/9b8a7329-d57a-47ba-9110-161e4876267d",
+    "verification": "pending"
+  },
+  {
     "id": "9b9da5ca-4570-4018-835e-bf6e02cb9681",
     "name": "STINKY JAKE",
     "country": null,
@@ -24784,6 +25259,17 @@
       "drum and bass"
     ],
     "source_url": "https://musicbrainz.org/artist/9be5414e-b906-4659-9c59-012ba7f7a154",
+    "verification": "pending"
+  },
+  {
+    "id": "9bea9fb2-b304-4d2a-a60c-1d9f1bec5c8a",
+    "name": "farmersmanual",
+    "country": "AT",
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/9bea9fb2-b304-4d2a-a60c-1d9f1bec5c8a",
     "verification": "pending"
   },
   {
@@ -24999,6 +25485,17 @@
     "verification": "pending"
   },
   {
+    "id": "9d292624-12f0-46b0-a46d-58ab912d11d8",
+    "name": "Steffi",
+    "country": "DE",
+    "description": "Dutch‐born Berlin‐based club DJ/producer Steffie Doms",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/9d292624-12f0-46b0-a46d-58ab912d11d8",
+    "verification": "pending"
+  },
+  {
     "id": "9d2b3b3c-6c2b-481b-82b8-83ba387fa43b",
     "name": "Shadow Wizard Money Gang",
     "country": null,
@@ -25097,6 +25594,17 @@
       "hardstyle"
     ],
     "source_url": "https://musicbrainz.org/artist/9d94c43f-85f7-4305-9bbc-921e1da8dbc6",
+    "verification": "pending"
+  },
+  {
+    "id": "9db1e69b-935f-4c1d-a48c-8bcca179a25c",
+    "name": "E Nomine",
+    "country": "DE",
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/9db1e69b-935f-4c1d-a48c-8bcca179a25c",
     "verification": "pending"
   },
   {
@@ -26016,6 +26524,17 @@
     "verification": "pending"
   },
   {
+    "id": "a2d11436-e38b-4cb1-b814-8f48648493af",
+    "name": "Alex Cortex",
+    "country": "DE",
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/a2d11436-e38b-4cb1-b814-8f48648493af",
+    "verification": "pending"
+  },
+  {
     "id": "a2e70e54-7dff-4f1a-9a1a-c02bd0372066",
     "name": "Peter Heppner",
     "country": "DE",
@@ -26270,7 +26789,8 @@
     "description": "Quentin Dupieux",
     "genres": [
       "electro",
-      "house"
+      "house",
+      "techno"
     ],
     "source_url": "https://musicbrainz.org/artist/a4a3048f-3968-4848-9f53-94e3d4f88b53",
     "verification": "pending"
@@ -26329,6 +26849,17 @@
       "drum and bass"
     ],
     "source_url": "https://musicbrainz.org/artist/a4e17568-7a8c-4b26-bc9a-c0a132f2e9c2",
+    "verification": "pending"
+  },
+  {
+    "id": "a4ec74be-22af-4471-a649-10e891623bbd",
+    "name": "Christian Wünsch",
+    "country": "ES",
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/a4ec74be-22af-4471-a649-10e891623bbd",
     "verification": "pending"
   },
   {
@@ -26553,6 +27084,17 @@
       "drum and bass"
     ],
     "source_url": "https://musicbrainz.org/artist/a65442a0-7cf2-4994-91ab-aa3d3bb7c960",
+    "verification": "pending"
+  },
+  {
+    "id": "a674b245-eeb9-4b68-b837-3d07cdbd1e23",
+    "name": "Tensal",
+    "country": "ES",
+    "description": "Spanish techno producer",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/a674b245-eeb9-4b68-b837-3d07cdbd1e23",
     "verification": "pending"
   },
   {
@@ -27075,7 +27617,8 @@
     "genres": [
       "afro house",
       "melodic techno",
-      "progressive house"
+      "progressive house",
+      "techno"
     ],
     "source_url": "https://musicbrainz.org/artist/a951f565-f3d0-4324-a3f9-3ab24617075b",
     "verification": "pending"
@@ -27233,6 +27776,17 @@
       "melodic techno"
     ],
     "source_url": "https://musicbrainz.org/artist/a9d53ca9-6c28-4be9-ab10-6c936a11d70b",
+    "verification": "pending"
+  },
+  {
+    "id": "a9d8e928-92bf-4b4e-92a7-ac4e4aa88db7",
+    "name": "Grad_U",
+    "country": null,
+    "description": "Lithuanian techno producer",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/a9d8e928-92bf-4b4e-92a7-ac4e4aa88db7",
     "verification": "pending"
   },
   {
@@ -27639,6 +28193,17 @@
     "verification": "pending"
   },
   {
+    "id": "ac4840b8-dd65-48d1-9d4a-8db33b94c54a",
+    "name": "Kaiserdisco",
+    "country": null,
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/ac4840b8-dd65-48d1-9d4a-8db33b94c54a",
+    "verification": "pending"
+  },
+  {
     "id": "ac4989a9-12de-41e5-af26-6ef59a881c20",
     "name": "Tomcraft",
     "country": "DE",
@@ -27959,6 +28524,7 @@
       "dubstep",
       "house",
       "melodic techno",
+      "techno",
       "trance"
     ],
     "source_url": "https://musicbrainz.org/artist/ae65c507-d9a0-4d42-9a6c-2b1f82158b9f",
@@ -28176,6 +28742,17 @@
     "verification": "pending"
   },
   {
+    "id": "afb6453b-7b86-4f12-a234-f4bb3e78f52c",
+    "name": "CoLD SToRAGE",
+    "country": "GB",
+    "description": "aka Tim Wright",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/afb6453b-7b86-4f12-a234-f4bb3e78f52c",
+    "verification": "pending"
+  },
+  {
     "id": "afe076ee-9d64-48d4-9fa8-09a4a4e7d77c",
     "name": "DJ Mad Dog",
     "country": "IT",
@@ -28338,7 +28915,8 @@
     "country": "BE",
     "description": "",
     "genres": [
-      "electro"
+      "electro",
+      "techno"
     ],
     "source_url": "https://musicbrainz.org/artist/b0e81c40-ea89-40b9-95b3-e63d5cad5e67",
     "verification": "pending"
@@ -28484,6 +29062,17 @@
       "electro"
     ],
     "source_url": "https://musicbrainz.org/artist/b16fd684-831e-4128-8120-6626e76f88c6",
+    "verification": "pending"
+  },
+  {
+    "id": "b175c5ad-2972-42e6-8450-ba6200467405",
+    "name": "Secret Cinema",
+    "country": "NL",
+    "description": "Dutch techno producer Jeroen Verheij",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/b175c5ad-2972-42e6-8450-ba6200467405",
     "verification": "pending"
   },
   {
@@ -30355,6 +30944,7 @@
       "house",
       "melodic techno",
       "progressive house",
+      "techno",
       "trance"
     ],
     "source_url": "https://musicbrainz.org/artist/bd052b81-353a-4bce-8cd8-72ba9d4ce414",
@@ -30896,6 +31486,17 @@
     "verification": "pending"
   },
   {
+    "id": "c0a8613f-e3df-4b02-864a-675dad00b4c4",
+    "name": "Lewis Fautzi",
+    "country": null,
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/c0a8613f-e3df-4b02-864a-675dad00b4c4",
+    "verification": "pending"
+  },
+  {
     "id": "c0be4074-098c-4f2e-a158-80b199b31b67",
     "name": "Several Definitions",
     "country": "CH",
@@ -30964,6 +31565,7 @@
       "house",
       "melodic techno",
       "progressive house",
+      "techno",
       "trance"
     ],
     "source_url": "https://musicbrainz.org/artist/c0fe9d3b-526c-491e-9814-a81571ebf2e5",
@@ -30975,7 +31577,8 @@
     "country": null,
     "description": "",
     "genres": [
-      "melodic techno"
+      "melodic techno",
+      "techno"
     ],
     "source_url": "https://musicbrainz.org/artist/c0ff7309-9e14-442e-a8d5-220915896e92",
     "verification": "pending"
@@ -31849,6 +32452,17 @@
     "verification": "pending"
   },
   {
+    "id": "c5af0c3f-e401-43ed-a096-b504606a05cb",
+    "name": "Ben Klock",
+    "country": "DE",
+    "description": "German techno producer",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/c5af0c3f-e401-43ed-a096-b504606a05cb",
+    "verification": "pending"
+  },
+  {
     "id": "c5d61cf2-502e-44db-83ce-01c1557c4105",
     "name": "Andor Gabriel",
     "country": null,
@@ -31980,6 +32594,17 @@
       "drum and bass"
     ],
     "source_url": "https://musicbrainz.org/artist/c66bbe00-4b0f-47dc-9b4d-18dd2328a268",
+    "verification": "pending"
+  },
+  {
+    "id": "c674d8cb-4bb8-419c-a588-f0678a518979",
+    "name": "Harry Potar",
+    "country": "FR",
+    "description": "techno producer",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/c674d8cb-4bb8-419c-a588-f0678a518979",
     "verification": "pending"
   },
   {
@@ -32184,6 +32809,17 @@
     "verification": "pending"
   },
   {
+    "id": "c7b0dab2-b7db-49d7-a8eb-20590c9a98ed",
+    "name": "Tommyknocker",
+    "country": "IT",
+    "description": "Italian DJ and producer Tommaso Marra",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/c7b0dab2-b7db-49d7-a8eb-20590c9a98ed",
+    "verification": "pending"
+  },
+  {
     "id": "c7ef3c08-33b6-44fe-bfa7-7d9a4afedf09",
     "name": "Михаил Гребенщиков",
     "country": "RU",
@@ -32298,6 +32934,17 @@
       "progressive house"
     ],
     "source_url": "https://musicbrainz.org/artist/c8eec78b-f3c5-4d59-a010-e709f7be4508",
+    "verification": "pending"
+  },
+  {
+    "id": "c8fd8932-5a2f-4fff-ad9c-a8016c4c1de6",
+    "name": "Billx",
+    "country": null,
+    "description": "Frenchcore",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/c8fd8932-5a2f-4fff-ad9c-a8016c4c1de6",
     "verification": "pending"
   },
   {
@@ -32466,6 +33113,17 @@
       "dubstep"
     ],
     "source_url": "https://musicbrainz.org/artist/ca7227bf-7be1-4f9e-844a-56bb86295103",
+    "verification": "pending"
+  },
+  {
+    "id": "ca89a1e5-8e3e-4de4-a946-0331dcbac12a",
+    "name": "Dusty Kid",
+    "country": "IT",
+    "description": "electronic music producer",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/ca89a1e5-8e3e-4de4-a946-0331dcbac12a",
     "verification": "pending"
   },
   {
@@ -33204,6 +33862,17 @@
     "verification": "pending"
   },
   {
+    "id": "cf30f965-cebb-45df-9397-a6707a1470f3",
+    "name": "Gary Beck",
+    "country": "GB",
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/cf30f965-cebb-45df-9397-a6707a1470f3",
+    "verification": "pending"
+  },
+  {
     "id": "cf331565-6523-49e1-8a79-d516ec0ce7cf",
     "name": "Solli Solomon",
     "country": "IT",
@@ -33488,6 +34157,17 @@
       "progressive house"
     ],
     "source_url": "https://musicbrainz.org/artist/d154cb2a-a0c9-4330-8f57-7825e74f355e",
+    "verification": "pending"
+  },
+  {
+    "id": "d17801d0-4353-4725-8bf5-d0bbedc403a6",
+    "name": "Michael Mayer",
+    "country": null,
+    "description": "German techno DJ/producer",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/d17801d0-4353-4725-8bf5-d0bbedc403a6",
     "verification": "pending"
   },
   {
@@ -34470,7 +35150,8 @@
     "country": null,
     "description": "deep house producer in Germany",
     "genres": [
-      "melodic techno"
+      "melodic techno",
+      "techno"
     ],
     "source_url": "https://musicbrainz.org/artist/d7e97cf7-ff80-4410-9a48-85ee25c34a96",
     "verification": "pending"
@@ -34877,6 +35558,17 @@
     "verification": "pending"
   },
   {
+    "id": "daa683bc-1a8d-48da-be35-864526c444a6",
+    "name": "Marco Carola",
+    "country": "IT",
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/daa683bc-1a8d-48da-be35-864526c444a6",
+    "verification": "pending"
+  },
+  {
     "id": "dacc2d64-7e59-42a8-87a9-10c53919aff2",
     "name": "Clean Bandit",
     "country": "GB",
@@ -35084,6 +35776,17 @@
       "drum and bass"
     ],
     "source_url": "https://musicbrainz.org/artist/db984e25-5320-4a1a-a9fb-dbe4ad160d62",
+    "verification": "pending"
+  },
+  {
+    "id": "db9ee7c8-d0b7-4004-972b-62d99dcd2d15",
+    "name": "Kangding Ray",
+    "country": null,
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/db9ee7c8-d0b7-4004-972b-62d99dcd2d15",
     "verification": "pending"
   },
   {
@@ -35473,7 +36176,8 @@
     "country": "DE",
     "description": "German DJ/producer Stefan Kozalla based in Hamburg/Cadaqués",
     "genres": [
-      "melodic techno"
+      "melodic techno",
+      "techno"
     ],
     "source_url": "https://musicbrainz.org/artist/dd4458c8-6728-4a44-980c-48107fa72bb8",
     "verification": "pending"
@@ -35980,6 +36684,17 @@
     "verification": "pending"
   },
   {
+    "id": "e04887f6-78ce-4164-859b-7de28ae6f7c0",
+    "name": "Wehbba",
+    "country": "ES",
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/e04887f6-78ce-4164-859b-7de28ae6f7c0",
+    "verification": "pending"
+  },
+  {
     "id": "e09f4bfd-f459-46a4-851a-39ed5a8ece26",
     "name": "Ego Death",
     "country": null,
@@ -36029,6 +36744,7 @@
     "country": "DE",
     "description": "",
     "genres": [
+      "techno",
       "trance"
     ],
     "source_url": "https://musicbrainz.org/artist/e0f2c167-4561-4b61-bda0-507df4f82bfc",
@@ -36700,6 +37416,17 @@
     "verification": "pending"
   },
   {
+    "id": "e46e3109-766c-45ba-9d4b-3bfb8c8fc941",
+    "name": "Orlando Voorn",
+    "country": "NL",
+    "description": "DJ & electronic music producer",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/e46e3109-766c-45ba-9d4b-3bfb8c8fc941",
+    "verification": "pending"
+  },
+  {
     "id": "e48c3cde-891c-4fdc-b8fa-163357689b41",
     "name": "Defiance",
     "country": null,
@@ -36716,6 +37443,7 @@
     "country": "DE",
     "description": "German happy hardcore/progressive trance band",
     "genres": [
+      "techno",
       "trance"
     ],
     "source_url": "https://musicbrainz.org/artist/e497aa76-e7de-4845-a4b7-e27bb9fc9967",
@@ -36777,6 +37505,17 @@
       "trance"
     ],
     "source_url": "https://musicbrainz.org/artist/e52e24fc-87b5-48e6-aa3d-2c66cc45cb6e",
+    "verification": "pending"
+  },
+  {
+    "id": "e565823c-c340-41d3-9936-528c875043c7",
+    "name": "Hertz",
+    "country": "SE",
+    "description": "Swedish techno duo",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/e565823c-c340-41d3-9936-528c875043c7",
     "verification": "pending"
   },
   {
@@ -36935,6 +37674,17 @@
     "verification": "pending"
   },
   {
+    "id": "e668d70e-058f-4b12-8907-99165d366813",
+    "name": "Unit Moebius",
+    "country": "NL",
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/e668d70e-058f-4b12-8907-99165d366813",
+    "verification": "pending"
+  },
+  {
     "id": "e66ab8b4-51c8-4271-bee3-0b914be8d221",
     "name": "ENØS",
     "country": "CH",
@@ -36956,6 +37706,17 @@
       "trance"
     ],
     "source_url": "https://musicbrainz.org/artist/e6789f87-64c3-4af3-89e7-acbeb7625203",
+    "verification": "pending"
+  },
+  {
+    "id": "e6d0179f-b899-4563-b6c6-88715aaae0b8",
+    "name": "LFO",
+    "country": "GB",
+    "description": "Mark Bell & Gez Varley: Low Frequency Oscillator",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/e6d0179f-b899-4563-b6c6-88715aaae0b8",
     "verification": "pending"
   },
   {
@@ -37204,6 +37965,17 @@
       "dubstep"
     ],
     "source_url": "https://musicbrainz.org/artist/e8c8a3c3-29b6-421e-b977-fb6796231d41",
+    "verification": "pending"
+  },
+  {
+    "id": "e8d1f02e-7e77-4415-85b6-dc17e08debbf",
+    "name": "Murcof",
+    "country": "MX",
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/e8d1f02e-7e77-4415-85b6-dc17e08debbf",
     "verification": "pending"
   },
   {
@@ -38662,6 +39434,7 @@
       "house",
       "melodic techno",
       "progressive house",
+      "techno",
       "trance"
     ],
     "source_url": "https://musicbrainz.org/artist/f1b1cf71-bd35-4e99-8624-24a6e15f133a",
@@ -39994,6 +40767,17 @@
     "verification": "pending"
   },
   {
+    "id": "f96f7f02-56cd-4084-98bd-cb725073bfb9",
+    "name": "Claudio PRC",
+    "country": null,
+    "description": "Italian techno producer",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/f96f7f02-56cd-4084-98bd-cb725073bfb9",
+    "verification": "pending"
+  },
+  {
     "id": "f977f143-f307-42e7-861a-29399f1f4acf",
     "name": "Casper Cole",
     "country": null,
@@ -40002,6 +40786,17 @@
       "progressive house"
     ],
     "source_url": "https://musicbrainz.org/artist/f977f143-f307-42e7-861a-29399f1f4acf",
+    "verification": "pending"
+  },
+  {
+    "id": "f994652c-b5f3-4a61-83f1-719fb3f039e7",
+    "name": "DJ Misjah",
+    "country": "NL",
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/f994652c-b5f3-4a61-83f1-719fb3f039e7",
     "verification": "pending"
   },
   {
@@ -40554,6 +41349,7 @@
       "house",
       "melodic techno",
       "progressive house",
+      "techno",
       "trance"
     ],
     "source_url": "https://musicbrainz.org/artist/fca94d64-9ada-4264-9373-4158e2f7c7e7",
@@ -40818,7 +41614,8 @@
     "country": "DE",
     "description": "digital hardcore band",
     "genres": [
-      "electro"
+      "electro",
+      "techno"
     ],
     "source_url": "https://musicbrainz.org/artist/fe404dd9-09b2-4ac8-a0e5-8da1c4027061",
     "verification": "pending"
@@ -41021,6 +41818,17 @@
       "dubstep"
     ],
     "source_url": "https://musicbrainz.org/artist/ffc6df7b-41b4-4c2c-a45d-aef08a281b9a",
+    "verification": "pending"
+  },
+  {
+    "id": "ffcf39e8-57ad-4e06-987b-d178b7fe34f5",
+    "name": "Mimetic",
+    "country": null,
+    "description": "",
+    "genres": [
+      "techno"
+    ],
+    "source_url": "https://musicbrainz.org/artist/ffcf39e8-57ad-4e06-987b-d178b7fe34f5",
     "verification": "pending"
   },
   {
