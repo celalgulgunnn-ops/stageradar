@@ -1582,5 +1582,29 @@
     "source": "https://hushpattaya.com/en/calendar",
     "price": "",
     "id": "2027-04-02TP52 Sailing World Championship 2027"
+  },
+  {
+    "city": "Pattaya",
+    "date": "2027-01-01",
+    "time": "21:00",
+    "name": "Party Night at Hollywood Pattaya",
+    "venue": "Hollywood Pattaya",
+    "artist": "Not announced",
+    "genre": "Club",
+    "source": "https://hushpattaya.com/en/calendar",
+    "price": "",
+    "id": "2027-01-01Party Night at Hollywood Pattaya"
+  },
+  {
+    "city": "Pattaya",
+    "date": "2027-01-02",
+    "time": "",
+    "name": "Sebastian Ros - B2B - Ricci",
+    "venue": "Republic Club Pattaya",
+    "artist": "Sebastian Ros - B2B - Ricci",
+    "genre": "Club",
+    "source": "https://hushpattaya.com/en/calendar",
+    "price": "",
+    "id": "2027-01-02Sebastian Ros - B2B - Ricci"
   }
 ]

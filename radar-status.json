@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T00:42:18.220468+07:00",
+  "checked_at": "2027-01-01T14:51:10.926423+07:00",
   "sources": [
     {
       "source": "https://republic-nightclub.com/events/",
@@ -23,7 +23,7 @@
     },
     {
       "source": "https://hushpattaya.com/en/calendar",
-      "new": 0,
+      "new": 2,
       "status": "ok"
     },
     {
