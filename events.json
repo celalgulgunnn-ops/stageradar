@@ -1666,5 +1666,29 @@
     "source": "https://hushpattaya.com/en/calendar",
     "price": "",
     "id": "2027-11-26Pattaya International Fireworks Festival 2027"
+  },
+  {
+    "city": "Pattaya",
+    "date": "2027-01-02",
+    "time": "21:00",
+    "name": "Hollywood Pattaya: International DJs for Christmas & Countdown 2027",
+    "venue": "Hollywood Pattaya",
+    "artist": "Hollywood Pattaya: International DJs for Christmas & Countdown 2027",
+    "genre": "Club",
+    "source": "https://hushpattaya.com/en/calendar",
+    "price": "",
+    "id": "2027-01-02Hollywood Pattaya: International DJs for Christmas & Countdown 2027"
+  },
+  {
+    "city": "Pattaya",
+    "date": "2027-01-20",
+    "time": "18:00",
+    "name": "INSTASAMKA Live in Pattaya – Asia Tour",
+    "venue": "Lotus Arena Pattaya",
+    "artist": "INSTASAMKA Live in Pattaya – Asia Tour",
+    "genre": "Club",
+    "source": "https://hushpattaya.com/en/calendar",
+    "price": "",
+    "id": "2027-01-20INSTASAMKA Live in Pattaya – Asia Tour"
   }
 ]

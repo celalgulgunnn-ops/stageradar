@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T00:55:55.111453+07:00",
+  "checked_at": "2027-01-02T14:28:06.038557+07:00",
   "sources": [
     {
       "source": "https://republic-nightclub.com/events/",
@@ -23,7 +23,7 @@
     },
     {
       "source": "https://hushpattaya.com/en/calendar",
-      "new": 5,
+      "new": 2,
       "status": "ok"
     },
     {
@@ -53,8 +53,8 @@
     },
     {
       "source": "https://www.clubber.agency/en/events/bangkok/techno/",
-      "status": "error",
-      "message": "The read operation timed out"
+      "new": 0,
+      "status": "ok"
     },
     {
       "source": "https://megatix.in.th/",
